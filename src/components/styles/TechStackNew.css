@@ -239,3 +239,15 @@
     margin-top: 3px;
   }
 }
+
+.techstack-letter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  font-size: 28px;
+  color: #fff;
+}

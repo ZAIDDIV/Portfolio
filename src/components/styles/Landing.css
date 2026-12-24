@@ -5,10 +5,6 @@
 
 /* Remove mobile photo and ensure 3D character is always hidden on mobile */
 @media only screen and (max-width: 768px) {
-  .character-model {
-    display: none !important;
-  }
-
   .landing-section,
   .landing-container {
     height: auto !important;
@@ -550,5 +546,27 @@ h2.landing-info-h2 {
 
   h2.landing-info-h2 {
     font-size: 75px;
+  }
+}
+/* 3D character on phones and tablets: sits behind the intro text */
+@media only screen and (max-width: 1024px) {
+  .character-model {
+    position: absolute;
+    top: 24vh;
+    bottom: auto;
+    height: 62vh;
+    z-index: 0;
+    opacity: 0.9;
+  }
+  .landing-container {
+    position: relative;
+    z-index: 2;
+  }
+  .character-model::before {
+    display: none;
+  }
+  .landing-image,
+  .mobile-photo {
+    display: none !important;
   }
 }
