@@ -17,20 +17,20 @@ const techStack: TechItem[][] = [
   ],
   [
     { name: "PHP", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/php/php-original.svg", url: "https://php.net" },
-    { name: "MySQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg", url: "https://mysql.com" },
+    { name: "MySQL", icon: "icons/mysql.svg", url: "https://mysql.com" },
     { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg", url: "https://python.org" },
   ],
   [
     { name: "Higgsfield", icon: "", url: "https://higgsfield.ai" },
-    { name: "Gemini", icon: "https://cdn.simpleicons.org/googlegemini/white", url: "https://gemini.google.com" },
-    { name: "Claude", icon: "https://cdn.simpleicons.org/claude/white", url: "https://claude.ai" },
+    { name: "Gemini", icon: "icons/googlegemini.svg", url: "https://gemini.google.com" },
+    { name: "Claude", icon: "icons/claude.svg", url: "https://claude.ai" },
     { name: "Manus", icon: "", url: "https://manus.im" },
   ],
   [
-    { name: "GPT", icon: "https://cdn.simpleicons.org/openai/white", url: "https://chatgpt.com" },
-    { name: "Ollama", icon: "https://cdn.simpleicons.org/ollama/white", url: "https://ollama.com" },
-    { name: "GitHub", icon: "https://cdn.simpleicons.org/github/white", url: "https://github.com" },
-    { name: "Git", icon: "https://cdn.simpleicons.org/git/white", url: "https://git-scm.com" },
+    { name: "GPT", icon: "icons/gpt.svg", url: "https://chatgpt.com" },
+    { name: "Ollama", icon: "icons/ollama.svg", url: "https://ollama.com" },
+    { name: "GitHub", icon: "icons/github.svg", url: "https://github.com" },
+    { name: "Git", icon: "icons/git.svg", url: "https://git-scm.com" },
   ],
 ];
 

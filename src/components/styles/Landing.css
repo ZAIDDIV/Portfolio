@@ -92,8 +92,9 @@
   .landing-h2-info {
     position: static !important;
     display: block;
-    width: auto;
+    width: 100% !important;
     margin: 0 !important;
+    margin-left: 0 !important;
     font-size: 20px !important;
     line-height: 1.5 !important;
     white-space: normal;
@@ -568,5 +569,11 @@ h2.landing-info-h2 {
   .landing-image,
   .mobile-photo {
     display: none !important;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .character-model::after {
+    width: 100%;
   }
 }

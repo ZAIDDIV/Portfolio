@@ -40,7 +40,7 @@ export const config = {
       "title": "Footwear E-Commerce Admin Panel",
       "category": "E-commerce",
       "technologies": "PHP, MySQL, Bootstrap",
-      "image": "",
+      "image": "images/projects/footwear.webp",
       "description": "Admin panel for a footwear store with product categories and order handling.",
       "link": "https://github.com/ZAIDDIV/Footwear-E-Commerce-Admin-Panel",
       "repo": "https://github.com/ZAIDDIV/Footwear-E-Commerce-Admin-Panel"
@@ -50,7 +50,7 @@ export const config = {
       "title": "Virtual Assistant",
       "category": "Desktop automation",
       "technologies": "Python, SpeechRecognition, pyttsx3",
-      "image": "",
+      "image": "images/projects/assistant.webp",
       "description": "Voice assistant that listens for a wake phrase, speaks feedback and opens configured apps.",
       "link": "https://github.com/ZAIDDIV/Virtual-Assistant",
       "repo": "https://github.com/ZAIDDIV/Virtual-Assistant"
@@ -60,27 +60,37 @@ export const config = {
       "title": "Budget Buddy",
       "category": "Personal finance",
       "technologies": "Python, Flask, SQLAlchemy",
-      "image": "",
-      "description": "Finance tracker for income, expenses and loans. In active development.",
+      "image": "images/projects/budget.webp",
+      "description": "Personal finance web app for tracking monthly budgets, spending and savings.",
       "link": "https://github.com/ZAIDDIV/Budget-Buddy",
       "repo": "https://github.com/ZAIDDIV/Budget-Buddy"
     },
     {
       "id": 4,
-      "title": "DBMS (ElectroStock)",
+      "title": "ElectroStock (DBMS)",
       "category": "Database coursework",
       "technologies": "Python, Flask, SQLAlchemy, MySQL",
-      "image": "",
-      "description": "Flask database application built on a CoreUI dashboard template.",
+      "image": "images/projects/dbms.webp",
+      "description": "Inventory and billing web app with products, stock, suppliers, warranty tracking, returns and reports.",
       "link": "https://github.com/ZAIDDIV/DBMS",
       "repo": "https://github.com/ZAIDDIV/DBMS"
     },
     {
       "id": 5,
+      "title": "Al-Jalil Premier School Website",
+      "category": "Website",
+      "technologies": "HTML, CSS, JavaScript",
+      "image": "images/projects/jps.webp",
+      "description": "Responsive website for a school in Qasimabad, Hyderabad, with admissions, academics and campus life pages.",
+      "link": "https://github.com/ZAIDDIV/jps-website",
+      "repo": "https://github.com/ZAIDDIV/jps-website"
+    },
+    {
+      "id": 6,
       "title": "Previous Portfolio",
       "category": "Website",
       "technologies": "Web",
-      "image": "",
+      "image": "images/projects/portfolio.webp",
       "description": "My earlier portfolio site.",
       "link": "https://zaiddiv.github.io/Portfolio/",
       "repo": "https://github.com/ZAIDDIV/Portfolio"
